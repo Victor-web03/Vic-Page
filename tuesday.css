@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(122, 230, 252);
+    background-position: 0cqh;
+}
+
+main{
+    border: 1px;
+}
+
+h1{
+    font-size: 40px;
+    font-style:inherit
+}
+
+
+
+p{
+  font-size: 65px;
+  font-weight: 550px;
+  font-family: var("open san");  
+}
+
+

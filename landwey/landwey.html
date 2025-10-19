@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .master {
+            background-color: rgb(243, 243, 243);
+            padding: 0 50px;
+        }
+
+        .sub-master {
+            background-color: white;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 30px;
+        }
+
+
+        .dropdowns {
+            background-color: antiquewhite;
+            width: 250px;
+            padding: 10px;
+            border-top: 3px solid orange;
+            display: none;
+            position: absolute;
+            right: 235px;
+            top: -12px;
+        }
+        .dropdown p:hover{
+            color: orange;
+        }
+        .holder {
+            position: relative;
+        }
+
+        .holders:hover .dropdown {
+            display: block;
+        }
+
+        .about {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="master">
+        <div class="sub-master">
+            <div>
+                <nav>
+                    <div class="image">
+                        <img src="https://landwey.ng/wp-content/uploads/2020/01/logoww.png" alt="">
+                    </div>
+                    <div class="holder">
+                        <div class="About">About</div>
+                        <div class="dropdown">
+                            <div class="holders">
+                                <p>Our Wey</p>
+                                <div class="dropdowns">
+                                    <p>Wey</p>
+                                    <p>Wey</p>
+                                    <p>Wey</p>
+                                    <p>Wey</p>
+                                </div>
+                                <div>
+                                    <p>Our Wey</p>
+                                    <p>WeyTV</p>
+                                    <p>Blog</p>
+                                    <p>Contact us</p>
+                                </div>
+                                
+                            </div>
+                            <div>
+
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

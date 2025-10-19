@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        body {
+            background-color: rgb(240, 242, 245);
+            width: 100%;
+        }
+
+        .background {
+            display: flex;
+        }
+
+        .background {
+            height: 100vh;
+            width: 70%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .p {
+            font-size: 200px;
+            font-weight: 200px;
+        }
+
+        .facebook {
+            width: 50%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* .firstdiv p {
+            font-size: 80px;
+            width: 500px;
+        } */
+
+        form input {
+            display: block;
+            width: 350px;
+            padding: 5px;
+            height: 30px;
+        }
+
+        .facebook {
+            background-color: white;
+            width: fit-content;
+            padding: 20px;
+            display: flex;
+            gap: 15px;
+            flex-direction: column;
+        }
+
+        .div {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        form {
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+        }
+
+        div button:nth-child(odd) {
+            width: 330px;
+            background-color: blue;
+            color: white;
+            border: none;
+        }
+
+        div button:last-child {
+            width: 200px;
+            background-color: rgb(66, 183, 42);
+            color: white;
+            border: 0;
+        }
+
+        div a {
+            text-decoration: none;
+        }
+
+        div a:hover {
+            text-decoration: underline;
+        }
+
+        .nav_img {
+            width: 90px;
+            height: 50px;
+            background: none;
+
+        }
+        .section2{
+            width: 70%;
+            background-color: white;
+        }
+        .first-div img{
+            width: 270px;
+            height: 150px;
+            margin-left: 60px;
+        }
+        .first-div h2{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 22px;
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background">
+        <section class="section1">
+            <div class="first-div">
+              <img src="https://static.xx.fbcdn.net/rsrc.php/y1/r/4lCu2zih0ca.svg" alt="">
+               <h2>facebook help you connect and share with the people in your life</h2>
+
+            </div>
+        </section>
+        <section class="section2">
+            <div class="second-div"></div>
+            <div>
+                <form>
+                    <input type="text" placeholder="email address or phone number" />
+                    <input type="password" placeholder="password">
+
+                </form>
+                <div class="div">
+                    <button>LOGIN</button>
+                    <a href=" "> forget password</a>
+                    <hr>
+                    <button>Create Account</button>
+
+                </div>
+            </div>
+            <div>
+                <a href="">Create a Page</a>
+                <span>for a celebrity, brand or business</span>
+            </div>
+            <div>
+                <span>victor</span>
+            </div>
+
+
+
+
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>

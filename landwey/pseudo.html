@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .First::first-letter{
+            color: orangered;
+            font-weight: bold;
+            font-size: 40px;
+        }
+
+        .second::first-line {
+            background-color: tomato;
+            color: whitesmoke;
+        }
+        .sqi{
+            text-align: center;
+        }
+        .sqi::before{
+            content: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04063dhfZgdk-nuOdHtS4Iz6EmR0uMx4n0g&s);
+        }
+        .sqi::after{
+            content: 'college of ICT';
+        }
+        ::marker{
+            font-size: 50px;
+            color: red;
+        }
+        ::placeholder{
+            color: red;
+        }
+        .hidden{
+            padding: 5px;
+            background-color: aqua;
+        }
+        .showing{
+            background-color: blue;
+            width: 222px;
+            height: 222px;
+            transition: all is ease 0.2s;
+        }
+        .showing:hover{
+            transform: translate(100px,200px);
+        }
+        .showing1{
+            background-color: aquamarine;
+            width: 180px;
+            height: 180px;
+            transition: all 1s ease 0.2s;
+        }
+        .showing1:hover{
+          transform: rotate(50deg);
+        }
+        .showing2{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            box-shadow: 20px 20px 10px 0;
+        }
+        .showing2:hover{
+            transform: scale(1.5) translate(200px) rotate(50deg);
+        }
+        .showing3{
+            background-color: palevioletred;
+            width: 300px;
+            height: 400px;
+            transition: all 1s ease 0.2s;
+        }
+        .showing3:hover{
+            transform: skew(40deg, 50deg );
+        }
+    </style>
+</head>
+
+<body>
+    <!-- @pseudo element -->
+    <div>
+        <p class="First">
+            The lord is my shepherd i shall not want he made lie down
+        </p>
+        <div class="second">
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+
+        </div>
+        <div>
+            <img src="" alt="">
+            <p></p>
+        </div>
+        <div class="sqi">Sqi</div>
+        <ul>
+            <li> Inioluwa</li>
+            <li>victor</li>
+            <li>daniel</li>
+            <li>james</li>
+            <input type="text" placeholder="name">
+            <div class="parent">
+             <p>portal</p>
+             <div class="hidden">
+                <p>guide</p>
+                <p>symbol</p>
+             </div>
+            </div>
+        </ul>
+        <div class="showing"></div>
+        <div class="showing1"></div>
+        <div class="showing2"></div>
+        <div class="showing3"></div>
+    </div>
+    
+</body>
+
+</html>

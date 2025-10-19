@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background: url("Muri-Ko.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: var("Cerebri Sans");
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    color: #fff;
+}
+
+main{
+    background-color: rgb(0, 0, 0, 0.9);
+    z-index: 1;
+    height: 100vh;
+    width: 100%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    border: 1px solid rgb(0, 0, 0);
+    position: fixed;
+    width: 100%;
+    height: 50px;
+    padding: 20px;
+    top: 0;
+    background-color: #000;
+    opacity: 0.5;
+    z-index: 2;
+}
+
+img{
+    width: 100px;
+}
+
+.text, .text2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 80px;
+    margin-right: -400px;
+    font-size: 10px;
+}
+
+span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color:  rgb(5, 60, 70) ;
+}
+
+
+.contain{
+    margin: 30px;
+    position: absolute;
+    bottom: 50px;
+    padding: 20px;
+    gap: 20px;
+}
+
+h1{
+    font-size: 60px;
+}
+
+.sub{
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.aa{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    gap: 10px;
+}
+
+h3{
+    color: blue;
+    transition: all 2s linear;
+}
+
+h3:hover{
+    color: blueviolet;
+}
+
+p{
+    font-weight: 700px;
+}
+
+button{
+    width: 150px;
+    height: 50px;
+    border-radius: 20px;
+    transition: all 2s linear;
+}
+
+button:hover{
+    background-color: #444;
+}
+.yt{
+    position: fixed;
+    bottom: 0;
+    padding: 20px;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(5, 126, 5);
+    height: 20px;
+    width: 20px;
+    border-radius: 30px;
+}
+    

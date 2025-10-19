@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="dev.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: lightgray;
+
+        }
+
+        nav {
+            width: 100%;
+            height: 70px;
+            background-color: #fff;
+            box-sizing: border-box;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            width: 700px;
+            padding: 5px;
+            border-radius: 5px;
+            margin: auto;
+            border: 1px solid lightgray;
+            margin-left: -3px;
+
+
+        }
+
+        input {
+            width: 500px;
+            border: none;
+            outline: none;
+            background-color: transparent;
+        }
+
+        div a {
+            text-decoration: none;
+        }
+
+        img {
+            width: 90px;
+            height: 60px;
+            background: none;
+            margin-right: 152px;
+        }
+
+        .big-div {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .header {
+            width: 100%;
+            height: 44px;
+            display: flex;
+            background-color: white;
+        }
+
+        .section1 {
+            width: 20%;
+            height: 100vh;
+            background-color: #fff;
+            box-sizing: border-box;
+        }
+
+        .section1 h1 {
+            font-size: 20px;
+            font-weight: 700;
+            font-family: SpotifyMixUI;
+        }
+
+        .section2 {
+            width: 60%;
+            height: 100vh;
+            background-color: cyan;
+
+        }
+
+        .div-h2 {
+            display: flex;
+            gap: 30px;
+            background-color: #fff;
+            padding-right: 70px;
+
+        }
+
+        .section3 {
+            width: 20%;
+            height: 100vh;
+            background-color: #fff;
+        }
+
+        .smallbox {
+            width: 200px;
+            height: 200px;
+            background-color: white;
+            margin: 2px;
+        }
+
+        .list-div {
+            display: block;
+
+        }
+
+        .list-div :hover {
+            text-decoration: underline;
+            text-decoration-color: blue;
+        }
+
+        .nav-image {
+            width: 600px;
+            height: 250px;
+            padding: 60px 50px;
+            padding-bottom: 40px;
+            /* margin: 10px 20px; */
+            margin-right: 150px;
+            display: flex;
+        }
+
+        .class p {
+            margin-bottom: auto;
+            padding: 5px;
+        }
+
+        button {
+            border: 2px solid blue;
+            width: 200px;
+            height: 40px;
+            color: #fff;
+            padding: 5px 8px;
+        }
+
+        .my-div {
+            margin-top: 40px;
+            background-color: rgba(223, 11, 11, 0.543);
+            margin-right: 200px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <header>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6J45YrEn78JEEiocW56BPtfFXQHGAbCnaIQ&s"
+                alt="">
+        </header>
+        <div class="container">
+            <span class="Material-symbol-outline"></span>
+            <input type="text" placeholder="search">
+            <a href=""><span>powered by Algolia</span></a>
+
+        </div>
+    </div>
+    <div class="big-div">
+        <section class="section1">
+            <div class="h1">
+                <h1>DEV Community is a community of 1,656,627 amazing developers</h1>
+            </div>
+            <p>We're a place where coders share, stay up-to-date and grow their careers.</p>
+            <button>
+                <input type="text" placeholder="Create Account">
+            </button>
+            <a href="">
+                <p>Log in</p>
+            </a>
+            <div class="list-div">
+                <a href="">
+                    <h3>Home</h3>
+                </a>
+                <a href="">
+                    <h3>podcast</h3>
+                </a>
+                <a href="">
+                    <h3>video</h3>
+                </a>
+                <a href="">
+                    <h3>tags</h3>
+                </a>
+
+            </div>
+        </section>
+        <section class="section2">
+            <div class="div-h2">
+                <a href="">
+                    <h1>Revelant</h1>
+                </a>
+                <a href="">
+                    <h2>Lastest</h2>
+                </a>
+                <a href="">
+                    <h2> top</h2>
+                </a>
+                <div class="my-div">
+                    <nav>
+                        <img class="nav-image"
+                            src="https://media.dev.to/cdn-cgi/image/width=775%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fv8vfdvpqozr6h7ctfo6k.png"
+                            alt="">
+                    </nav>
+
+                </div>
+
+
+            </div>
+            <div></div>
+        </section>
+        <section class="section3">
+            <div class="bigbox">
+                <div class="smallbox">
+                    <div></div>
+                    <h1># discuss</h1>
+                    <p>Discussion threads targeting the whole community</p>
+                </div>
+
+                <div class="smallbox"></div>
+                <div class="smallbox"></div>
+                <div class="smallbox"></div>
+                <div class="smallbox"></div>
+                <div class="smallbox"></div>
+
+                <div></div>
+        </section>
+
+    </div>
+
+
+</body>
+
+</html>
